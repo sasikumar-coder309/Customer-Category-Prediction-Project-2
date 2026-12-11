@@ -13,7 +13,8 @@ st.set_page_config(
 )
 
 # Step 3 - Load complete model
-joblib.dump(complete_model, "customer_knn_model.pkl")
+complete_model = joblib.load("customer_knn_model.pkl")
+
 
 scaler = complete_model['scaler']
 model = complete_model['model']
